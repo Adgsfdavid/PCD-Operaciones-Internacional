@@ -20,7 +20,7 @@ from google.oauth2.service_account import Credentials
 # ==========================================
 FLOTA_MASTER_DATA = [
     ("FORD", "CARGO", "A02CS4V"), ("CHEVROLET", "BUS", "A0378AK"), ("CHEVROLET", "BUS", "A0424AK"),
-    ("FOTON", "FOTON", "A04AV4T"), ("FORD", "CARGO", "A07CZ7A"),
+    ("FOTON", "FOTON", "A04AV4T"), ("FORD", "CARGO", "A07CZ7A"), ("FORD", "CARGO", "A14BK5P"),
     ("MITSUBISHI", "L200", "A12BK8R"), 
     ("MITSUBISHI", "L300", "A13CS4G"), ("MITSUBISHI", "L300", "A15AT9B"), 
     ("MITSUBISHI", "L300", "A20CD8V"), ("MITSUBISHI", "L200", "A20EF9G"), ("MITSUBISHI", "CANTER", "A21BC1D"),
